@@ -1,0 +1,10 @@
+perturbation,mean_accuracy_pct,mean_drop_pct,worst_accuracy_pct,max_flip_rate_pct,mean_ece_pct,break_severity,break_parameter
+dark_noise,47.4,47.1,9.9,90.1,8.3909,3.0,×0.4 + σ=0.09
+blur_noise,50.92,43.58,23.7,75.8,7.3654,2.0,σ=1 + σ=0.06
+rotation_blur,56.46,38.04,28.0,71.5,8.1959,2.0,36° + σ=1
+salt_pepper,62.38,32.12,37.3,61.8,9.2024,3.0,5%
+gaussian_blur,78.98,15.52,60.4,38.3,2.5325,4.0,σ=2
+rotation,80.46,14.04,74.1,25.4,3.4292,5.0,90°
+gaussian_noise,81.64,12.86,71.0,28.0,2.7084,5.0,σ=0.15
+brightness_bright,85.46,9.04,74.3,24.4,2.2505,5.0,×3
+brightness_dark,92.98,1.52,89.4,8.6,1.5769,,

@@ -1,0 +1,11 @@
+Copy your trained model files from the Colab checkpoints folder
+(Drive: robustness_caltech101/checkpoints) into this folder:
+
+  Caltech-101 (101 classes, real photos):
+    resnet18_caltech101.pt          (standard model)
+    resnet18_caltech101_robust.pt   (robust model)
+
+The older CIFAR files (resnet18_cifar10.pt, resnet18_cifar100.pt and their _robust versions)
+also work if you put them here: a menu in the sidebar then switches between versions.
+
+The names must match exactly. Then run:  python -m streamlit run app.py

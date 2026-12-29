@@ -1,0 +1,11 @@
+perturbation,category,Standard,Robust training,Median-filter defence,delta_Robust training,delta_Median-filter defence
+clean,-,94.3,94.5,81.8,0.2,-12.5
+gaussian_blur,seen in robust training,35.94,78.98,33.16,43.04,-2.78
+brightness_dark,seen in robust training,81.12,92.98,57.38,11.86,-23.74
+brightness_bright,seen in robust training,74.34,85.46,56.66,11.12,-17.68
+rotation,seen in robust training,59.78,80.46,39.12,20.68,-20.66
+gaussian_noise,seen in robust training,38.92,81.64,53.36,42.72,14.44
+salt_pepper,held out,59.86,62.38,80.0,2.52,20.14
+blur_noise,unseen combination,27.18,50.92,34.3,23.74,7.12
+dark_noise,unseen combination,25.34,47.4,31.38,22.06,6.04
+rotation_blur,unseen combination,25.24,56.46,20.36,31.22,-4.88
